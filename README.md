@@ -1,27 +1,24 @@
-# Library 
+# Library Search App
 
-Application de recherche de livres construite avec React, TypeScript et Tailwind CSS
+Application de recherche de livres avec React, TypeScript et Tailwind CSS.
+Disponible sur : https://library-app-supinfo.vercel.app/
 
+## Clone
 
-## Objectif du Projet
+git clone https://github.com/Ylianb/library-app-supinfo.git
+cd library-app-supinfo
 
-Application web moderne permettant de rechercher des livres, afficher leurs détails et voir les ajouts récents.
 
 ## Installation
 
-
 npm install
+
+## Run
+
 npm run dev
 
-## Architecture
+L'application sera accessible sur `http://localhost:3000`
 
-- `src/components/` : Composants
-- `src/pages/` : Pages de l'application
-- `src/contexts/` : État global
-- `src/hooks/` : Hooks
-- `src/types/` : Types TypeScript
+## Build
 
-## APIs Utilisées
-
-- Open Library Search, Works, RecentChanges
-- Wikipedia API
+npm run build
